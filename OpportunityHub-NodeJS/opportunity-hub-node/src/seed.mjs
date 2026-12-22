@@ -1,0 +1,70 @@
+// Fictional records for exploring the interface. Dates are relative to first launch.
+export const categories = [
+  'Competitions', 'Hackathons', 'Internships', 'Scholarships',
+  'Startup funding', 'Government schemes', 'Conferences', 'Workshops', 'Jobs', 'Research'
+];
+
+const samples = [
+  ['Robotics Design Challenge', 'CircuitWorks Student Collective', 'Competitions', 'Robotics', 'Bengaluru', 'India', 'Offline', 12, 0, '₹50,000', 'Undergraduate', 'Teams of 2–4', 'Design and present a working robotics prototype in a student engineering challenge.'],
+  ['Build for Tomorrow Hackathon', 'FutureStack Labs', 'Hackathons', 'AI & ML', 'Online', 'India', 'Online', 18, 0, '₹1,00,000', 'All students', 'Teams of 1–4', 'Build a practical technology solution around sustainability, accessibility or public services.'],
+  ['Global STEM Scholars Program', 'Meridian Education Foundation', 'Scholarships', 'Science', 'Worldwide', 'International', 'Online', 24, 0, 'Full tuition', 'Undergraduate', 'Individual', 'A sample scholarship program supporting students pursuing STEM degrees and research projects.'],
+  ['Mechanical Design Internship', 'Vertex Design Studio', 'Internships', 'Mechanical design', 'Pune', 'India', 'Hybrid', 9, 0, '₹15,000 / month', 'Undergraduate', 'Individual', 'Explore CAD, design documentation and prototype development with a product design team.'],
+  ['Climate Innovation Seed Grant', 'GreenBridge Foundation', 'Startup funding', 'Energy', 'Mumbai', 'India', 'Hybrid', 32, 0, '₹5 lakh', 'Startup founders', 'Teams of 1–5', 'Support early-stage climate technology concepts through mentoring and seed funding.'],
+  ['Aerospace Student Design Cup', 'AeroFuture Society', 'Competitions', 'Aerospace', 'Hyderabad', 'India', 'Offline', 26, 250, '₹75,000', 'Undergraduate', 'Teams of 2–5', 'Develop a conceptual aircraft design and communicate the engineering trade-offs to a judging panel.'],
+  ['Embedded Systems Bootcamp', 'OpenCircuit Academy', 'Workshops', 'Electronics', 'Bengaluru', 'India', 'Hybrid', 15, 499, 'Certificate', 'All students', 'Individual', 'Practice embedded development through guided sessions and a small capstone project.'],
+  ['International Materials Symposium', 'Materials Learning Forum', 'Conferences', 'Manufacturing', 'Singapore', 'International', 'Hybrid', 41, 0, 'Travel support', 'Postgraduate', 'Individual', 'Share research on materials processing and connect with an international academic community.'],
+  ['Graduate Mechanical Engineer', 'Atlas Motion Systems', 'Jobs', 'Mechanical design', 'Chennai', 'India', 'Offline', 21, 0, '₹4–6 LPA', 'Graduate', 'Individual', 'An entry-level design engineering role involving CAD models and manufacturing coordination.'],
+  ['Smart Manufacturing Challenge', 'FactoryNext Network', 'Hackathons', 'Manufacturing', 'Online', 'India', 'Online', 7, 0, '₹60,000', 'All students', 'Teams of 2–4', 'Prototype a digital solution for a manufacturing process and present your approach.'],
+  ['Renewable Energy Fellowship', 'Sunrise Research Trust', 'Research', 'Energy', 'Berlin', 'International', 'Offline', 38, 0, 'Fully funded', 'Undergraduate', 'Individual', 'A sample research fellowship exploring renewable energy systems and laboratory methods.'],
+  ['Student Innovation Grant', 'Innovation Mission Office', 'Government schemes', 'Entrepreneurship', 'New Delhi', 'India', 'Hybrid', 30, 0, '₹2 lakh', 'All students', 'Teams of 1–5', 'A sample public innovation grant for student-led prototypes and early validation.'],
+  ['Computer Vision Open Challenge', 'VisionForge Lab', 'Competitions', 'AI & ML', 'Online', 'India', 'Online', 14, 0, '₹40,000', 'All students', 'Teams of 1–3', 'Create a computer vision model for a labelled image dataset and present your evaluation.'],
+  ['Product Design Internship', 'Form & Function Studio', 'Internships', 'Product design', 'Delhi', 'India', 'Hybrid', 28, 0, '₹12,000 / month', 'Undergraduate', 'Individual', 'Work on research, concept sketches and CAD for consumer product development.'],
+  ['Women in Engineering Scholarship', 'Northstar Learning Fund', 'Scholarships', 'Mechanical design', 'Worldwide', 'International', 'Online', 35, 0, 'Full tuition', 'Undergraduate', 'Individual', 'A sample education award for engineering students with academic and project experience.'],
+  ['CleanTech Founder Accelerator', 'TerraLaunch Network', 'Startup funding', 'Energy', 'Bengaluru', 'India', 'Hybrid', 19, 0, 'Mentorship + funding', 'Startup founders', 'Teams of 1–5', 'Validate a clean technology startup concept with mentors and industry partners.'],
+  ['Autonomous Systems Research Meet', 'Systems Research Circle', 'Conferences', 'Robotics', 'Online', 'International', 'Online', 48, 0, 'Certificate', 'Postgraduate', 'Individual', 'Discuss research methods and emerging work in autonomous systems.'],
+  ['CAD and Simulation Sprint', 'Digital Engineering Guild', 'Workshops', 'Mechanical design', 'Pune', 'India', 'Offline', 11, 299, 'Certificate', 'All students', 'Individual', 'Learn introductory CAD workflows and interpret simulation results through guided exercises.'],
+  ['EV Mobility Designathon', 'Mobility Commons', 'Competitions', 'Automotive', 'Chennai', 'India', 'Hybrid', 22, 0, '₹80,000', 'Undergraduate', 'Teams of 2–4', 'Develop an electric mobility concept with a clear engineering and user experience rationale.'],
+  ['Semiconductor Summer Internship', 'Silicon Research Studio', 'Internships', 'Electronics', 'Bengaluru', 'India', 'Offline', 33, 0, '₹18,000 / month', 'Undergraduate', 'Individual', 'Explore semiconductor process documentation and basic device characterization in a supervised setting.'],
+  ['Research Travel Award', 'Frontier Science Fund', 'Scholarships', 'Science', 'Worldwide', 'International', 'Online', 44, 0, 'Travel support', 'Postgraduate', 'Individual', 'A sample award supporting participation in academic meetings and research exchanges.'],
+  ['Social Impact Hack Weekend', 'CivicCode Community', 'Hackathons', 'Software', 'Mumbai', 'India', 'Offline', 6, 0, '₹30,000', 'All students', 'Teams of 2–5', 'Work with a team to prototype solutions for community service challenges.'],
+  ['Manufacturing Skills Initiative', 'Skills Development Office', 'Government schemes', 'Manufacturing', 'Karnataka', 'India', 'Hybrid', 40, 0, 'Training support', 'All students', 'Individual', 'A sample skills initiative for practical manufacturing and quality fundamentals.'],
+  ['Computational Fluid Dynamics Lab', 'FlowWorks Academy', 'Workshops', 'Aerospace', 'Hyderabad', 'India', 'Online', 17, 399, 'Certificate', 'Undergraduate', 'Individual', 'Explore introductory flow simulation concepts and interpretation with worked examples.'],
+  ['Autonomous Rover Challenge', 'TerraMotion Students', 'Competitions', 'Robotics', 'Mysuru', 'India', 'Offline', 16, 0, '₹35,000', 'Undergraduate', 'Teams of 2–4', 'Design a mobile rover for a simulated exploration course and document your design.'],
+  ['Applied CAD Design League', 'DesignBridge Society', 'Competitions', 'Mechanical design', 'Pune', 'India', 'Hybrid', 29, 199, '₹45,000', 'All students', 'Individual', 'Create a detailed mechanical assembly from a product design brief.'],
+  ['Campus Product Sprint', 'Prototype Commons', 'Competitions', 'Product design', 'Delhi', 'India', 'Offline', 20, 0, '₹25,000', 'Undergraduate', 'Teams of 2–5', 'Present a user-centred prototype and explain the choices behind it.'],
+  ['Data for Cities Hackathon', 'Urban Metrics Lab', 'Hackathons', 'AI & ML', 'Online', 'India', 'Online', 10, 0, '₹55,000', 'All students', 'Teams of 1–4', 'Explore open civic datasets and build a clear, useful dashboard.'],
+  ['Embedded Innovation Jam', 'SignalWorks Collective', 'Hackathons', 'Electronics', 'Bengaluru', 'India', 'Hybrid', 36, 0, '₹70,000', 'Undergraduate', 'Teams of 2–4', 'Build a connected hardware prototype with a short technical demonstration.'],
+  ['Circular Economy Hack', 'LoopLab Network', 'Hackathons', 'Energy', 'Online', 'International', 'Online', 23, 0, '€2,000', 'All students', 'Teams of 1–5', 'Prototype a digital tool that helps reduce material waste.'],
+  ['CAE Simulation Internship', 'ModelWorks Engineering', 'Internships', 'Mechanical design', 'Pune', 'India', 'Hybrid', 14, 0, '₹14,000 / month', 'Undergraduate', 'Individual', 'Assist with simulation setup, result documentation and design reviews.'],
+  ['Research Computing Internship', 'Computational Science Studio', 'Internships', 'Software', 'Singapore', 'Singapore', 'Offline', 42, 0, 'Travel and stipend', 'Undergraduate', 'Individual', 'Support reproducible computational experiments with a research mentor.'],
+  ['EV Systems Summer Placement', 'MotionGrid Studio', 'Internships', 'Automotive', 'Chennai', 'India', 'Offline', 31, 0, '₹16,000 / month', 'Undergraduate', 'Individual', 'Explore electric mobility systems through supervised engineering tasks.'],
+  ['Applied Robotics Research Placement', 'Kinema Research Centre', 'Internships', 'Robotics', 'Munich', 'Germany', 'Offline', 46, 0, 'Fully funded', 'Undergraduate', 'Individual', 'Join a supervised research placement in robot simulation and evaluation.'],
+  ['Engineering Access Scholarship', 'Horizon Learning Trust', 'Scholarships', 'Mechanical design', 'India', 'India', 'Online', 27, 0, '₹60,000', 'Undergraduate', 'Individual', 'Support engineering students with education expenses and mentoring.'],
+  ['Global Research Exchange Award', 'Scholar Bridge Foundation', 'Scholarships', 'Science', 'Worldwide', 'International', 'Online', 50, 0, 'Fully funded', 'Postgraduate', 'Individual', 'Fund a short academic exchange focused on scientific collaboration.'],
+  ['Founders in Manufacturing Grant', 'MakeForward Foundation', 'Startup funding', 'Manufacturing', 'Pune', 'India', 'Hybrid', 34, 0, '₹4 lakh', 'Startup founders', 'Teams of 1–5', 'Support early manufacturing ventures with validation grants and mentoring.'],
+  ['Deep Tech Incubator Cohort', 'NovaLaunch Centre', 'Startup funding', 'Electronics', 'Hyderabad', 'India', 'Hybrid', 43, 0, 'Mentorship + funding', 'Startup founders', 'Teams of 1–5', 'Develop a deep technology venture with product and business mentors.'],
+  ['Student Enterprise Pitch Fund', 'BrightIdeas Collective', 'Startup funding', 'Entrepreneurship', 'Online', 'India', 'Online', 13, 0, '₹1 lakh', 'All students', 'Teams of 1–4', 'Present a student venture concept and a practical validation plan.'],
+  ['District Innovation Support', 'Regional Innovation Office', 'Government schemes', 'Manufacturing', 'Karnataka', 'India', 'Hybrid', 37, 0, 'Prototype support', 'Startup founders', 'Individual', 'A sample initiative supporting local product development and innovation.'],
+  ['Digital Skills Development Scheme', 'Skills Exchange Office', 'Government schemes', 'Software', 'India', 'India', 'Online', 25, 0, 'Training support', 'All students', 'Individual', 'Explore a sample programme offering introductory digital skills training.'],
+  ['Advanced Materials Conference', 'Materials Research Assembly', 'Conferences', 'Manufacturing', 'London', 'United Kingdom', 'Hybrid', 39, 0, 'Certificate', 'Postgraduate', 'Individual', 'Discuss materials research methods and recent laboratory findings.'],
+  ['Student Engineering Symposium', 'Engineering Exchange', 'Conferences', 'Mechanical design', 'Bengaluru', 'India', 'Offline', 22, 299, 'Certificate', 'Undergraduate', 'Individual', 'Present a student engineering project to a community of peers.'],
+  ['Computer Vision Practical Lab', 'PixelScience Academy', 'Workshops', 'AI & ML', 'Online', 'India', 'Online', 19, 0, 'Certificate', 'All students', 'Individual', 'Work through image analysis exercises in a guided workshop.'],
+  ['Product Prototyping Workshop', 'FormLab Learning', 'Workshops', 'Product design', 'Mumbai', 'India', 'Offline', 28, 599, 'Certificate', 'All students', 'Individual', 'Learn rapid prototyping and user feedback methods.'],
+  ['Graduate Design Engineer', 'Axis Product Systems', 'Jobs', 'Mechanical design', 'Bengaluru', 'India', 'Hybrid', 23, 0, '₹4–7 LPA', 'Graduate', 'Individual', 'An entry-level product engineering role focused on design documentation.'],
+  ['Manufacturing Engineering Trainee', 'Precision Motion Group', 'Jobs', 'Manufacturing', 'Pune', 'India', 'Offline', 33, 0, '₹4–6 LPA', 'Graduate', 'Individual', 'Support production engineering and quality documentation as a trainee.'],
+  ['Junior Automation Engineer', 'ControlPath Systems', 'Jobs', 'Robotics', 'Ahmedabad', 'India', 'Offline', 30, 0, '₹4–6 LPA', 'Graduate', 'Individual', 'Assist with industrial automation integration and system testing.'],
+  ['Energy Systems Research Grant', 'OpenEnergy Research Fund', 'Research', 'Energy', 'Worldwide', 'International', 'Online', 54, 0, 'Research funding', 'Postgraduate', 'Individual', 'Support a research proposal on renewable energy system modelling.'],
+  ['Applied AI Research Fellowship', 'Frontier Computing Institute', 'Research', 'AI & ML', 'Toronto', 'Canada', 'Offline', 47, 0, 'Fully funded', 'Postgraduate', 'Individual', 'Work with a research mentor on applied machine learning experiments.'],
+  ['Thermal Engineering Research Award', 'ThermaLab Foundation', 'Research', 'Aerospace', 'Online', 'International', 'Online', 49, 0, '₹1 lakh', 'Undergraduate', 'Individual', 'Prepare a research proposal in thermal engineering and energy systems.']
+];
+
+export function makeSeed(now = new Date()) {
+  const day = (offset) => new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() + offset)).toISOString().slice(0, 10);
+  return samples.map((s, i) => ({
+    id: 'demo-' + (i + 1), title: s[0], organization: s[1], category: s[2], domain: s[3],
+    location: s[4], country: s[5], format: s[6], deadline: day(s[7]), fee: s[8],
+    reward: s[9], education: s[10], teamSize: s[11], description: s[12],
+    funding: s[9] === 'Fully funded' ? 'Fully funded' : s[9] === 'Full tuition' ? 'Partially funded' : 'Not specified',
+    url: '', demo: 1, verified: 0, status: 'published', createdAt: day(-i)
+  }));
+}

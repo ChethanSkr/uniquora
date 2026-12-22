@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 370" fill="none">
+  <defs>
+    <radialGradient id="glow"><stop stop-color="#6578b8" stop-opacity=".72"/><stop offset="1" stop-color="#25365b" stop-opacity="0"/></radialGradient>
+    <linearGradient id="gold" x1="0" x2="1" y1=".2" y2=".8" gradientUnits="objectBoundingBox"><stop stop-color="#fff1b8"/><stop offset=".25" stop-color="#ffcf78"/><stop offset=".57" stop-color="#ff9f4e"/><stop offset=".8" stop-color="#e96232"/><stop offset="1" stop-color="#ac3f32"/></linearGradient>
+    <linearGradient id="rim" x2=".95" y2="1"><stop stop-color="#fff1b1"/><stop offset=".55" stop-color="#ffba65"/><stop offset="1" stop-color="#d45430"/></linearGradient>
+    <linearGradient id="base" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#596f9c"/><stop offset="1" stop-color="#263757"/></linearGradient>
+    <linearGradient id="basefront" x2="0" y2="1"><stop stop-color="#344966"/><stop offset="1" stop-color="#19243e"/></linearGradient>
+    <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#435578"/><stop offset="1" stop-color="#253552"/></linearGradient>
+    <pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#b0bce2" opacity=".23"/></pattern>
+  </defs>
+  <ellipse cx="336" cy="188" rx="290" ry="184" fill="url(#glow)"/>
+  <path d="M52 22h554v323H52z" fill="url(#dots)" opacity=".65"/>
+  <g stroke="#8799c9" stroke-opacity=".33" stroke-width="1.2">
+    <ellipse cx="334" cy="203" rx="245" ry="93" transform="rotate(-15 334 203)"/>
+    <ellipse cx="334" cy="203" rx="214" ry="72" transform="rotate(-15 334 203)"/>
+    <ellipse cx="334" cy="203" rx="263" ry="110" transform="rotate(-15 334 203)" stroke-dasharray="3 7"/>
+    <path d="M99 249C188 325 409 314 548 186" stroke-dasharray="3 7"/>
+  </g>
+  <g fill="#ffba72">
+    <path d="m110 81 2.8 7.2 7.2 2.8-7.2 2.8L110 101l-2.8-7.2-7.2-2.8 7.2-2.8z"/>
+    <path d="m520 48 2 5.5 5.5 2-5.5 2-2 5.5-2-5.5-5.5-2 5.5-2z"/>
+    <circle cx="550" cy="226" r="4"/><circle cx="171" cy="264" r="3.5"/>
+  </g>
+  <g fill="#9aaee5"><circle cx="192" cy="52" r="3"/><circle cx="489" cy="281" r="3"/><path d="m554 110 2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></g>
+  <ellipse cx="334" cy="313" rx="135" ry="22" fill="#080f24" opacity=".48"/>
+  <path d="m222 282 108-32 116 30-109 37z" fill="url(#base)"/>
+  <path d="m222 282 115 35v14l-115-35z" fill="url(#basefront)"/>
+  <path d="m337 317 109-37v14l-109 37z" fill="#19263e"/>
+  <path d="m229 280 103-29 108 29-103 34z" stroke="#8294bd" stroke-opacity=".75"/>
+  <path d="m252 265 81-24 85 23-82 28z" fill="#64789d"/>
+  <path d="m252 265 84 27v12l-84-27z" fill="#36496b"/>
+  <path d="m336 292 82-28v12l-82 28z" fill="#243652"/>
+  <path d="m278 248 57-17 58 17-57 20z" fill="#8090ac"/>
+  <path d="m278 248 58 20v9l-58-20z" fill="#425474"/>
+  <path d="m336 268 57-20v9l-57 20z" fill="#2c3e5b"/>
+  <!-- Handles behind the cup -->
+  <path d="M270 100c-28-18-53-5-52 17 1 28 26 48 64 52l-5-12c-28-7-45-24-46-41-1-11 13-15 31-5z" fill="url(#gold)"/>
+  <path d="M395 100c28-18 52-5 51 17-1 28-26 48-64 52l5-12c28-7 45-24 46-41 1-11-13-15-31-5z" fill="url(#gold)"/>
+  <path d="M312 193c3 20-1 32-16 41l-9 6c18 11 64 13 87-1l-10-6c-15-8-20-23-17-41z" fill="url(#gold)"/>
+  <path d="M288 237c18 9 64 12 85-1v7c-20 14-65 11-85 1z" fill="#bc4b2e"/>
+  <path d="M255 85c3 54 20 104 66 122 8 4 17 4 25 0 46-19 63-68 68-122z" fill="url(#gold)"/>
+  <path d="M255 85c3 54 20 104 66 122 4 2 8 3 12 3-31-23-47-69-51-119z" fill="#fff3b5" opacity=".38"/>
+  <path d="M413 89c-5 58-23 103-68 118 29-27 40-65 45-115z" fill="#c84a2e" opacity=".34"/>
+  <ellipse cx="334" cy="85" rx="79" ry="21" fill="url(#rim)"/>
+  <ellipse cx="334" cy="84" rx="67" ry="14" fill="#bd633c"/>
+  <path d="M269 88c25-15 100-17 130 0-29 13-101 17-130 0z" fill="#e98a49"/>
+  <path d="m333 112 8 18 19 4-15 13 4 20-17-10-17 10 4-20-15-13 20-4z" fill="#fff0b0" stroke="#dc793d" stroke-width="2"/>
+  <path d="M260 91c10 8 30 13 52 15" stroke="#fff3c6" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  <!-- Floating information panels -->
+  <g transform="translate(64 119) rotate(-8)">
+    <rect x="2" y="5" width="130" height="48" rx="12" fill="#0b142d" opacity=".35"/>
+    <rect width="130" height="48" rx="12" fill="url(#glass)" stroke="#7485b1" stroke-opacity=".8"/>
+    <rect x="8" y="8" width="32" height="32" rx="8" fill="#f19b62"/>
+    <path d="m16 23 8-6 8 6-8 6z M19 26v4l5 3 5-3v-4" stroke="#33233a" stroke-width="1.8" stroke-linejoin="round"/>
+    <text x="47" y="21" fill="#f4f5fc" font-family="Arial,sans-serif" font-size="11" font-weight="700">Scholarships</text>
+    <text x="47" y="34" fill="#b8c4e1" font-family="Arial,sans-serif" font-size="9">Explore funding</text>
+  </g>
+  <g transform="translate(445 156) rotate(8)">
+    <rect x="2" y="5" width="141" height="48" rx="12" fill="#0b142d" opacity=".35"/>
+    <rect width="141" height="48" rx="12" fill="url(#glass)" stroke="#7485b1" stroke-opacity=".8"/>
+    <rect x="8" y="8" width="32" height="32" rx="8" fill="#a9a5f0"/>
+    <path d="m21 17-6 7 6 7m7-14 6 7-6 7m-3-15-3 16" stroke="#33315d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="47" y="21" fill="#f4f5fc" font-family="Arial,sans-serif" font-size="11" font-weight="700">Hackathons</text>
+    <text x="47" y="34" fill="#b8c4e1" font-family="Arial,sans-serif" font-size="9">Build together</text>
+  </g>
+</svg>

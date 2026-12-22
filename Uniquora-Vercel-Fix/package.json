@@ -1,0 +1,20 @@
+{
+  "name": "opportunity-hub",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A local-first opportunity discovery and application tracker",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env --watch server.mjs",
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "test": "node --test",
+    "admin": "node --env-file-if-exists=.env src/create-admin.mjs"
+  },
+  "dependencies": {
+    "@libsql/client": "0.18.0"
+  },
+  "main": "server.mjs"
+}
